@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 # Configuration
 STATE_FILE = "seen_bounties.json"
 MAX_COMMENTS = 25 # Filter out overcrowded threads
+MAX_PER_REPO = 3  # Avoid flooding alerts from a single repository
 
 # GitHub search queries for active bounty opportunities
 SEARCH_QUERIES = [
